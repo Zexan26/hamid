@@ -81,8 +81,8 @@ export const DESTINATIONS: Destination[] = [
     description: 'Teduh, luas, dan selalu punya sudut baru untuk berjalan pelan.',
     detail:
       'Mulai dari gerbang utama, ikuti jalur kanopi dan sisakan waktu untuk duduk di dekat kolam Victoria. Datang pagi untuk udara paling segar sebelum kabut naik dari permukaan air.',
-    image: '/src/assets/images/dest_kebun_raya_1797564605840.jpg',
-    photoCredit: 'Foto kurasi · Kawasan Kolam Victoria',
+    image: '/src/assets/images/real_kebun_raya.jpg',
+    photoCredit: 'Foto: Cep Budhi Darma / Wikimedia Commons (CC BY-SA 4.0)',
     routes: [
       'Stasiun Bogor → Jalan Ir. H. Juanda → Pintu 1 Kebun Raya',
       'Terminal Baranangsiang → Jalan Pajajaran → Pintu 1',
@@ -106,8 +106,8 @@ export const DESTINATIONS: Destination[] = [
     description: 'Ruang hijau kota untuk jogging pagi, duduk teduh, dan jeda yang sederhana.',
     detail:
       'Datang saat pagi ketika jalur jogging belum terlalu ramai. Taman ini cocok untuk mengawali perjalanan kota dengan ritme yang ringan dan udara bersih.',
-    image: '/src/assets/images/dest_taman_heulang_1797564606704.jpg',
-    photoCredit: 'Foto kurasi · Jalur Pagi Tanah Sareal',
+    image: '/src/assets/images/real_taman_heulang.jpg',
+    photoCredit: 'Foto: Tribun Travel',
     routes: [
       'Stasiun Bogor → Jalan Kebon Pedes → Jalan Heulang',
       'Kebun Raya → Jalan Pajajaran → Jalan Ahmad Yani → Jalan Heulang',
@@ -131,8 +131,8 @@ export const DESTINATIONS: Destination[] = [
     description: 'Taman kecil di tengah kota untuk membaca, mengobrol, atau menunggu hujan reda.',
     detail:
       'Sisipkan Taman Kencana di antara agenda pusat kota. Jalurnya singkat, suasananya pelan, dan deretan rumah berarsitektur lama serta kedai di sekitarnya menjadi penutup yang hangat.',
-    image: '/src/assets/images/dest_taman_kencana_1797564605737.jpg',
-    photoCredit: 'Foto kurasi · Selepas Gerimis Babakan',
+    image: '/src/assets/images/real_taman_kencana.jpg',
+    photoCredit: 'Foto: Taman Kencana / Tripadvisor',
     routes: [
       'Stasiun Bogor → Jalan Pajajaran → Jalan Taman Kencana',
       'Kebun Raya → Jalan Pajajaran → Taman Kencana',
@@ -156,8 +156,8 @@ export const DESTINATIONS: Destination[] = [
     description: 'Koleksi fauna Nusantara dan jejak sains yang tersimpan di kawasan Kebun Raya.',
     detail:
       'Berdiri sejak 1894, Museum Zoologi menyimpan ratusan spesimen fauna Indonesia termasuk kerangka paus biru ikonik. Jadikan kunjungan ini pasangan yang pas setelah berjalan di Kebun Raya Bogor.',
-    image: '/src/assets/images/dest_museum_zoologi_1797564604440.jpg',
-    photoCredit: 'Foto kurasi · Beranda Kolonial Paledang',
+    image: '/src/assets/images/real_museum_zoologi.jpg',
+    photoCredit: 'Foto: RXerself / Wikimedia Commons (CC BY-SA 4.0)',
     routes: [
       'Stasiun Bogor → Jalan Ir. H. Juanda → Pintu 1 Kebun Raya',
       'Kebun Raya Bogor → Jalur dalam menuju Museum Zoologi',
@@ -181,8 +181,8 @@ export const DESTINATIONS: Destination[] = [
     description: 'Ruang bersejarah yang menyimpan potongan penting perjalanan kota dan kemerdekaan.',
     detail:
       'Menempati bangunan kolonial abad ke-18 yang tenang, museum ini menghadirkan diorama dan arsip Pembela Tanah Air. Kunjungan singkat yang memberi konteks mendalam tentang wajah kota Bogor.',
-    plateCode: 'ARSIP PLATE 05 · GEDUNG 1745',
-    photoCredit: 'Ilustrasi arsitektur · Fasad Jl. Jend. Sudirman',
+    image: '/src/assets/images/real_museum_peta.jpg',
+    photoCredit: 'Foto: Indonesia Kaya',
     routes: [
       'Stasiun Bogor → Jalan Jenderal Sudirman → Museum PETA',
       'Terminal Baranangsiang → Jalan Pajajaran → Jalan Sudirman',
@@ -206,8 +206,8 @@ export const DESTINATIONS: Destination[] = [
     description: 'Kopi, cahaya sore menembus kaca, dan obrolan panjang tanpa perlu tergesa.',
     detail:
       'Datang menjelang sore saat cahaya hangat masuk melalui dinding kaca dan bayangan rumpun bambu memanjang. Pesan kopi susu dan temani dengan kudapan hangat selepas hujan.',
-    image: '/src/assets/images/dest_kopi_nako_1797564607074.jpg',
-    photoCredit: 'Foto kurasi · Paviliun Kaca Kuntum',
+    image: '/src/assets/images/real_kopi_nako.jpg',
+    photoCredit: 'Foto: Kopi Nako Doc / ObserverID',
     routes: [
       'Stasiun Bogor → Jalan Pajajaran → Tajur → Kopi Nako Kuntum',
       'Kebun Raya → Jalan Pajajaran arah Tajur',
@@ -290,7 +290,7 @@ export const STORIES: Story[] = [
     title: 'Kenapa Bogor selalu terasa seperti jeda?',
     excerpt:
       'Tentang pepohonan tua yang menahan terik, bau tanah basah setelah pukul dua siang, dan ritme jalan yang melambat dengan sendirinya.',
-    image: '/src/assets/images/dest_kebun_raya_1797564605840.jpg',
+    image: '/src/assets/images/real_kebun_raya.jpg',
     pullQuote:
       'Di kota ini, hujan tidak datang untuk menghentikan langkah—ia hanya mengajak kita duduk sebentar dan memperhatikan suara daun.',
     paragraphs: [

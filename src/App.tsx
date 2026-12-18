@@ -436,7 +436,11 @@ export default function App() {
                         {dest.description}
                       </p>
 
-                      <div className="mt-4 pt-3 border-t border-[#DCE3DF] flex items-center justify-between gap-3 text-xs text-[#526461]">
+                      <p className="mt-3 text-[11px] text-[#6B7C78] truncate">
+                        {dest.photoCredit}
+                      </p>
+
+                      <div className="mt-3 pt-3 border-t border-[#DCE3DF] flex items-center justify-between gap-3 text-xs text-[#526461]">
                         <span className="inline-flex items-center gap-1.5 font-mono tabular-nums">
                           <Clock className="w-3.5 h-3.5 text-[#17594A]" />
                           {dest.duration}
